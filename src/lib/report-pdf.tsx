@@ -55,13 +55,14 @@ function registerFonts() {
 
   const fontDir = path.join(process.cwd(), "src", "lib", "fonts");
 
-  Font.register({
-    family: "Rubik",
-    fonts: [
-      { src: path.join(fontDir, "Rubik-Regular.ttf") },
-      { src: path.join(fontDir, "Rubik-Bold.ttf"), fontWeight: "bold" },
-    ],
-  });
+ Font.register({
+  family: "Rubik",
+  fonts: [
+    { src: path.join(fontDir, "Rubik-Regular.ttf"), fontWeight: 400, fontStyle: "normal" },
+    { src: path.join(fontDir, "Rubik-Bold.ttf"), fontWeight: 700, fontStyle: "normal" },
+    { src: path.join(fontDir, "Rubik-Regular.ttf"), fontWeight: 400, fontStyle: "italic" },
+  ],
+});
 
   Font.registerHyphenationCallback((word) => [word]);
 
